@@ -6,6 +6,22 @@ A password-protected Django web application that scans Nifty 500 NSE stocks for 
 
 ---
 
+## Screenshots
+
+### Login Page
+![Login](login.png)
+
+### Home Page
+![Home](home.png)
+
+### Results Page
+![Results](results.png)
+
+### Telegram Signal
+![Telegram](telegram.png)
+
+---
+
 ## What it does
 
 - Scans **500+ NSE-listed stocks** across all sectors
@@ -14,16 +30,6 @@ A password-protected Django web application that scans Nifty 500 NSE stocks for 
 - Displays results in a **clean web interface** sorted by best PnL
 - Sends **top signals to Telegram** with one click
 - Exports results to **Excel** for further analysis
-
----
-
-## Screenshots
-
-### Home Page
-![Home](screenshots/home.png)
-
-### Results Page
-![Results](screenshots/results.png)
 
 ---
 
@@ -56,12 +62,12 @@ A password-protected Django web application that scans Nifty 500 NSE stocks for 
 
 FinBee uses a momentum breakout strategy on 5-minute candle data:
 
-- Price above MA20 and MA50 (uptrend confirmation)
-- RSI above threshold (momentum)
-- Volume surge above average (institutional activity)
-- Minimum liquidity filter (traded value)
+- Price above MA20 and MA50 — uptrend confirmation
+- RSI above threshold — momentum signal
+- Volume surge above average — institutional activity
+- Minimum liquidity filter — traded value threshold
 
-> ⚠️ **Disclaimer:** This is a paper trading research tool only. 
+> ⚠️ **Disclaimer:** This is a paper trading research tool only.
 > It does not execute real trades and does not constitute financial advice.
 
 ---
